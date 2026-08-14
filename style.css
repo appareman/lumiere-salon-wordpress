@@ -1,0 +1,18 @@
+/*
+Theme Name: lumiere-salon
+Theme URI: https://example.com/
+Author: Your Name
+Author URI: https://example.com/
+Description: 美容室Lumiereのデザインを移植したWordPressテーマ。
+Version: 1.0
+Requires at least: 6.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: lumiere-salon
+*/
+
+/*
+ * このファイルはWordPressがテーマを識別するためのヘッダー情報専用です。
+ * 実際のスタイルは assets/css/style.css に記述し、functions.phpで読み込みます。
+ */
